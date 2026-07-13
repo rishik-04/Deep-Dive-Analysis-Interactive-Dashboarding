@@ -1,0 +1,41 @@
+CustomerID,CustomerName,Segment,OrderDate,OrderValue,ProductCategory,ConversionStatus,ChurnStatus,SessionDuration_min,PagesVisited,FunnelStage,Region
+C001,Alice Johnson,Premium,2024-01-05,320.50,Electronics,Converted,No,12.5,8,Purchase,North
+C002,Bob Smith,Standard,2024-01-06,85.00,Clothing,Converted,No,6.2,4,Purchase,South
+C003,Carol White,Standard,2024-01-07,0.00,Home & Garden,Abandoned,Yes,2.1,2,Cart,East
+C004,David Brown,Premium,2024-01-08,540.00,Electronics,Converted,No,18.3,11,Purchase,West
+C005,Emma Davis,Standard,2024-01-09,120.75,Books,Converted,No,7.8,5,Purchase,North
+C006,Frank Miller,Premium,2024-01-10,0.00,Clothing,Abandoned,Yes,1.5,1,Browse,South
+C007,Grace Wilson,Standard,2024-01-11,65.00,Books,Converted,No,5.4,3,Purchase,East
+C008,Henry Moore,Premium,2024-01-12,890.00,Electronics,Converted,No,22.1,14,Purchase,West
+C009,Iris Taylor,Standard,2024-01-13,0.00,Home & Garden,Abandoned,Yes,3.0,2,Cart,North
+C010,James Anderson,Standard,2024-01-14,200.00,Clothing,Converted,No,9.6,6,Purchase,South
+C011,Karen Thomas,Premium,2024-01-15,450.50,Electronics,Converted,No,15.7,10,Purchase,East
+C012,Leo Jackson,Standard,2024-01-16,0.00,Books,Abandoned,Yes,1.2,1,Browse,West
+C013,Maria Harris,Premium,2024-01-17,700.00,Electronics,Converted,No,20.4,13,Purchase,North
+C014,Nathan Martin,Standard,2024-01-18,95.25,Clothing,Converted,No,6.9,4,Purchase,South
+C015,Olivia Garcia,Standard,2024-01-19,0.00,Home & Garden,Abandoned,Yes,2.8,2,Cart,East
+C016,Paul Martinez,Premium,2024-01-20,610.00,Electronics,Converted,No,17.2,11,Purchase,West
+C017,Quinn Robinson,Standard,2024-01-21,150.00,Books,Converted,No,8.5,5,Purchase,North
+C018,Rachel Clark,Standard,2024-01-22,0.00,Clothing,Abandoned,Yes,1.8,2,Browse,South
+C019,Steve Lewis,Premium,2024-01-23,980.00,Electronics,Converted,No,25.3,16,Purchase,East
+C020,Tina Lee,Standard,2024-01-24,75.50,Books,Converted,No,5.1,3,Purchase,West
+C021,Uma Walker,Premium,2024-01-25,0.00,Electronics,Abandoned,Yes,3.5,2,Cart,North
+C022,Victor Hall,Standard,2024-01-26,220.00,Home & Garden,Converted,No,10.2,7,Purchase,South
+C023,Wendy Allen,Standard,2024-01-27,0.00,Clothing,Abandoned,Yes,1.0,1,Browse,East
+C024,Xavier Young,Premium,2024-01-28,530.00,Electronics,Converted,No,16.8,10,Purchase,West
+C025,Yara Hernandez,Standard,2024-01-29,110.00,Books,Converted,No,7.3,5,Purchase,North
+C026,Zara King,Premium,2024-01-30,760.00,Electronics,Converted,No,21.6,13,Purchase,South
+C027,Aaron Wright,Standard,2024-02-01,55.00,Clothing,Converted,No,4.8,3,Purchase,East
+C028,Bella Scott,Standard,2024-02-02,0.00,Home & Garden,Abandoned,Yes,2.3,2,Cart,West
+C029,Carlos Green,Premium,2024-02-03,420.00,Electronics,Converted,No,14.9,9,Purchase,North
+C030,Diana Adams,Standard,2024-02-04,180.00,Books,Converted,No,9.1,6,Purchase,South
+C031,Ethan Baker,Standard,2024-02-05,0.00,Clothing,Abandoned,Yes,1.6,1,Browse,East
+C032,Fiona Gonzalez,Premium,2024-02-06,850.00,Electronics,Converted,No,23.4,15,Purchase,West
+C033,George Nelson,Standard,2024-02-07,90.00,Home & Garden,Converted,No,6.5,4,Purchase,North
+C034,Hannah Carter,Premium,2024-02-08,0.00,Electronics,Abandoned,Yes,4.1,3,Cart,South
+C035,Ian Mitchell,Standard,2024-02-09,130.00,Books,Converted,No,7.7,5,Purchase,East
+C036,Julia Perez,Standard,2024-02-10,0.00,Clothing,Abandoned,Yes,1.9,1,Browse,West
+C037,Kevin Roberts,Premium,2024-02-11,670.00,Electronics,Converted,No,19.5,12,Purchase,North
+C038,Laura Turner,Standard,2024-02-12,250.00,Home & Garden,Converted,No,11.3,7,Purchase,South
+C039,Mike Phillips,Standard,2024-02-13,0.00,Books,Abandoned,Yes,2.6,2,Cart,East
+C040,Nina Campbell,Premium,2024-02-14,910.00,Electronics,Converted,No,24.7,15,Purchase,West
